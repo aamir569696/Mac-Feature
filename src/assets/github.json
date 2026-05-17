@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Portfolio Website",
+    "description": "A personal portfolio website to showcase projects and skills using HTML, CSS, and JavaScript.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "repolink": "https://github.com/amir-dev/portfolio-website",
+    "demolink": "https://amir-portfolio.netlify.app"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "title": "Todo App",
+    "description": "A simple and interactive todo application with add, delete, and mark complete features.",
+    "tags": ["JavaScript", "DOM", "App"],
+    "repolink": "https://github.com/amir-dev/todo-app",
+    "demolink": "https://todo-app-amir.netlify.app"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "Weather App",
+    "description": "Weather forecasting app using API to show real-time weather data.",
+    "tags": ["API", "JavaScript", "Weather"],
+    "repolink": "https://github.com/amir-dev/weather-app",
+    "demolink": "https://weather-amir.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "Blog Website",
+    "description": "A responsive blog website layout with multiple pages and clean UI design.",
+    "tags": ["HTML", "CSS", "Responsive"],
+    "repolink": "https://github.com/amir-dev/blog-website",
+    "demolink": "https://blog-amir.netlify.app"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd",
+    "title": "Calculator App",
+    "description": "A digital calculator with full functionality using JavaScript logic and UI design.",
+    "tags": ["JavaScript", "Calculator", "Project"],
+    "repolink": "https://github.com/amir-dev/calculator-app",
+    "demolink": "https://calculator-amir.netlify.app"
+  }
+]

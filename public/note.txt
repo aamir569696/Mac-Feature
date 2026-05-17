@@ -1,0 +1,128 @@
+/**
+ * @file: amir.profile.config.ts
+ * @author: Muhammad Amir
+ * @summary: Frontend Developer Portfolio Configuration
+ */
+
+// --------------------------------------------------
+// 1. CORE SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES6+)",
+    "Responsive Design",
+    "Flexbox",
+    "CSS Grid",
+  ],
+  concepts: [
+    "DOM Manipulation",
+    "Event Handling",
+    "Animations (AOS)",
+    "UI/UX Basics",
+    "Clean Code Practices"
+  ],
+  tools: ["Git", "GitHub", "Version Control"]
+};
+
+// --------------------------------------------------
+// 2. PROFESSIONAL PROFILE
+// --------------------------------------------------
+
+class DeveloperProfile {
+
+  public name: string = "Muhammad Amir";
+  public role: string = "Frontend Developer";
+  public email: string = "aamir569696@gmail.com";
+  public phone: string = "+92 323 5979349";
+
+  public github: string = "https://github.com/aamir569696";
+  public linkedin: string = "https://linkedin.com/in/muhammad-aamir";
+
+  /** PROFILE SUMMARY */
+  public getSummary(): string {
+    return `
+      Motivated Frontend Developer with strong skills in HTML, CSS, and JavaScript.
+      Experienced in building real-world projects with animations, interactive UI,
+      and responsive layouts. Currently pursuing BS Computer Science and improving
+      practical development skills daily.
+    `;
+  }
+
+  // --------------------------------------------------
+  // 3. PROJECTS
+  // --------------------------------------------------
+
+  public projects() {
+    return [
+      {
+        name: "Personal Portfolio Website",
+        link: "https://aamir569696.github.io/Portfolio-website/",
+        features: [
+          "Responsive Design",
+          "Sidebar Navigation",
+          "Scroll Effects",
+          "Preloader",
+          "Modern UI"
+        ]
+      },
+      {
+        name: "Typing Speed Test Web App",
+        link: "https://aamir569696.github.io/Typing-speed/",
+        features: [
+          "WPM Calculation",
+          "Accuracy Tracking",
+          "Real-time Interaction",
+          "JavaScript Logic"
+        ]
+      }
+    ];
+  }
+
+  // --------------------------------------------------
+  // 4. EDUCATION
+  // --------------------------------------------------
+
+  public education() {
+    return {
+      degree: "BS Computer Science",
+      university: "Gomal University, Pakistan",
+      status: "Currently Enrolled"
+    };
+  }
+
+  // --------------------------------------------------
+  // 5. CAREER GOAL
+  // --------------------------------------------------
+
+  public careerObjective(): string {
+    return `
+      Looking for internships or entry-level frontend roles
+      to apply skills on real-world projects and grow as a developer.
+    `;
+  }
+}
+
+// --------------------------------------------------
+// EXPORT PROFILE
+// --------------------------------------------------
+
+export default new DeveloperProfile();
+
+
+// --------------------------------------------------
+// TERMINAL VIEW (STYLE OUTPUT)
+// --------------------------------------------------
+
+/*
+$ amir --status
+
+> Name: Muhammad Amir
+> Role: Frontend Developer
+> Status: Open for Internship / Entry-Level Roles
+> Location: Pakistan
+> Skills Loaded... [██████████] 100%
+> Ready to Build 
+*/
